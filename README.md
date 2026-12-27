@@ -33,7 +33,7 @@ con el porcentaje** y el **tiempo restante** al lado.
 ## Instalación
 
 ```bash
-git clone https://github.com/TU_USUARIO/bambu-print-omarchy.git \
+git clone https://github.com/TU_USUARIO/omarchy-bambu-widget.git \
   ~/.config/omarchy/plugins/omarchyuser.bambu-print
 
 ~/.config/omarchy/plugins/omarchyuser.bambu-print/install.sh
