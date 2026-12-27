@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "author": "omarchyuser",
   "description": "Live 3D print progress and remaining time from a Bambu Lab printer sent from Bambu Studio.",
+  "license": "MIT",
   "kinds": ["bar-widget"],
   "entryPoints": { "barWidget": "BarWidget.qml" },
   "barWidget": {

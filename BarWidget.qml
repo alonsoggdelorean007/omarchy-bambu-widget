@@ -3,6 +3,7 @@ import Quickshell
 import Quickshell.Io
 import qs.Commons
 import qs.Commons as Commons
+import qs.Commons.Translations
 import qs.Ui
 
 // Live Bambu Lab print progress for the bar.
@@ -62,7 +63,7 @@ BarWidget {
   readonly property string tooltipText: !connected ? strings.t("bar.tooltipOffline")
     : strings.t("bar.tooltip").arg(Commons.I18n.formatNumber(percent)).arg(formatTime(remainingMinutes))
 
-  Commons.Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
+  Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
   visible: hasPrint
   implicitWidth: button.implicitWidth
