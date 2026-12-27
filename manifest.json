@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "omarchyuser.bambu-print",
+  "id": "io.github.omarchyuser.bambu-print",
   "name": "Bambu Print",
   "version": "1.0.0",
   "author": "omarchyuser",

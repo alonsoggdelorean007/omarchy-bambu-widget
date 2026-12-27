@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 -B -u %h/.config/omarchy/plugins/omarchy.bambu-print/bambu_monitor.py
+ExecStart=/usr/bin/python3 -B -u %h/.config/omarchy/plugins/io.github.omarchyuser.bambu-print/bambu_monitor.py
 Restart=on-failure
 RestartSec=5
 UMask=0077

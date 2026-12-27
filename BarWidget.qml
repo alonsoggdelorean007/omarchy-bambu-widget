@@ -11,7 +11,7 @@ import qs.Ui
 // Click for details, right-click to reconnect, middle-click for Bambu Studio.
 BarWidget {
   id: root
-  moduleName: "omarchyuser.bambu-print"
+  moduleName: "io.github.omarchyuser.bambu-print"
 
   property int percent: 0
   property int remainingMinutes: 0

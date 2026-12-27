@@ -34,10 +34,10 @@ con el porcentaje** y el **tiempo restante** al lado.
 
 ```bash
 git clone https://github.com/TU_USUARIO/omarchy-bambu-widget.git \
-  ~/.config/omarchy/plugins/omarchyuser.bambu-print
+  ~/.config/omarchy/plugins/io.github.omarchyuser.bambu-print
 
-~/.config/omarchy/plugins/omarchyuser.bambu-print/install.sh
-omarchy bar put omarchyuser.bambu-print --section right
+~/.config/omarchy/plugins/io.github.omarchyuser.bambu-print/install.sh
+omarchy bar put io.github.omarchyuser.bambu-print --section right
 ```
 
 `install.sh` copia el servicio de usuario
@@ -61,6 +61,16 @@ del plugin con los datos de la pantalla de la impresora
 
 > `config.json` está excluido en `.gitignore`: no lo subas a GitHub, contiene
 > el código de acceso de tu impresora.
+
+## Eliminación
+
+Para eliminar el plugin y el servicio:
+
+```bash
+~/.config/omarchy/plugins/io.github.omarchyuser.bambu-print/install.sh --remove
+```
+
+Esto detendrá el servicio, eliminará el widget de la barra y borrará todos los archivos asociados.
 
 ## Controles
 
@@ -89,7 +99,7 @@ del plugin con los datos de la pantalla de la impresora
 systemctl --user status bambu-print-monitor.service
 journalctl --user -u bambu-print-monitor.service -f
 cat ~/.cache/omarchy-bambu-print.json
-omarchy agent look plugin ~/.config/omarchy/plugins/omarchyuser.bambu-print
+omarchy agent look plugin ~/.config/omarchy/plugins/io.github.omarchyuser.bambu-print
 ```
 
 ## English
@@ -100,8 +110,8 @@ plus a details popup on click. Auto-discovers the printer from Bambu Studio's
 configuration, verifies its TLS certificate against Bambu's CA, and reads
 (read-only) the local MQTT status feed with Python's standard library.
 
-Install: clone into `~/.config/omarchy/plugins/omarchyuser.bambu-print`, run
-`./install.sh`, then `omarchy bar put omarchyuser.bambu-print --section right`.
+Install: clone into `~/.config/omarchy/plugins/io.github.omarchyuser.bambu-print`, run
+`./install.sh`, then `omarchy bar put io.github.omarchyuser.bambu-print --section right`.
 
 ## Licencia
 
