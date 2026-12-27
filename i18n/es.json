@@ -1,0 +1,19 @@
+{
+  "bar.title": "Bambu Lab",
+  "bar.printing": "Imprimiendo",
+  "bar.paused": "En pausa",
+  "bar.prepare": "Preparando",
+  "bar.finished": "Finalizada",
+  "bar.failed": "Error",
+  "bar.idle": "Sin impresión activa",
+  "bar.offline": "Impresora desconectada",
+  "bar.remaining": "Tiempo restante",
+  "bar.done": "Completada",
+  "bar.layer": "Capa %1 de %2",
+  "bar.nozzle": "Boquilla %1 °C",
+  "bar.bed": "Base %1 °C",
+  "bar.error": "Error %1",
+  "bar.tooltip": "%1% · %2 restantes",
+  "bar.tooltipOffline": "Sin conexión con la impresora",
+  "bar.hint": "Clic izquierdo: detalles · Clic derecho: reconectar · Clic central: Bambu Studio"
+}

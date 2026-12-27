@@ -1,0 +1,16 @@
+[Unit]
+Description=Bambu Lab print status monitor for the Omarchy bar
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -B -u %h/.config/omarchy/plugins/omarchy.bambu-print/bambu_monitor.py
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+MemoryMax=64M
+
+[Install]
+WantedBy=default.target
